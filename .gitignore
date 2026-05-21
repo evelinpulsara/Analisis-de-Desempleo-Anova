@@ -1,0 +1,11 @@
+# Dependencias y caché de Next.js
+.next/
+node_modules/
+
+# Variables de entorno (¡nunca subir!)
+.env.local
+.env*.local
+
+# Archivos grandes o temporales
+*.sst
+*.log

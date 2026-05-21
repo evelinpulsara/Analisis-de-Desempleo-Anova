@@ -1,0 +1,4 @@
+﻿Dataset,Metrica_Evaluada,F_Estadistico,P_Valor,Resultado_Test,Significativo,Conclusion_Socioeconomica
+SENA,Matriculados por Programa,2.1407,2.1528e-68,RECHAZA H0 (p < 0.05),SI,La demanda educativa esta altamente polarizada. Ciertos programas concentran de forma masiva las matriculas.
+Empleos Publicos,Cargos por Sector Administrativo,1.8497,4.2513e-02,RECHAZA H0 (p < 0.05),SI,Existen diferencias reales en las plantas de personal del Estado; la fuerza laboral burocratica varia segun el sector.
+Inclusion Social,Beneficiarios por Escolaridad,1.9647,9.1152e-02,NO RECHAZA H0 (p >= 0.05),NO,Demuestra equidad y neutralidad. Los programas de asistencia social impactan de forma uniforme sin importar la escolaridad.
