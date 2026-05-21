@@ -729,7 +729,7 @@ export default function HomePage() {
             <iframe
               title="test anova"
               width="1140"
-              height="541.25"
+              //cambio de la URL del dashboard de power bi para mostrar el test ANOVA
               src="https://app.powerbi.com/view?r=eyJrIjoiYzU2NWVhZTQtNzViOS00MzdhLTlhYzUtODVhMTc2MzQ4MjliIiwidCI6IjhkMzY4MzZlLTZiNzUtNGRlNi1iYWI5LTVmNGIxNzc1NDI3ZiIsImMiOjR9"
               frameBorder="0"
               allowFullScreen={true}
